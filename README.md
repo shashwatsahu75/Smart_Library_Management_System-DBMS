@@ -4,7 +4,7 @@ A database-driven **Smart Library Management System** developed using C++ and My
 
 The system is designed to organize library data efficiently through structured database tables and SQL operations.
 
-## 🚀 Project Overview
+## 🚀 Project Overview 
 
 The Smart Library Management System is a DBMS-based academic project that focuses on designing and managing a library database. It uses MySQL for database operations and C++ for application-level interaction.
 
