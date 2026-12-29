@@ -12,7 +12,7 @@ The project demonstrates how database concepts can be implemented in a practical
 
 ## ✨ Key Features
 
-- **Database Creation:** Structured library database using MySQL.
+- **Database Creation:** Structured library database using MySQL. 
 - **Table Management:** Creation and organization of relational database tables.
 - **Data Insertion:** Inserting sample records into database tables.
 - **Basic SQL Queries:** Performing essential database operations.
