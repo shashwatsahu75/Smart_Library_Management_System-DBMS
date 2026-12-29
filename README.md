@@ -11,7 +11,7 @@ The Smart Library Management System is a DBMS-based academic project that focuse
 The project demonstrates how database concepts can be implemented in a practical library management scenario.
   
 ## ✨ Key Features
- 
+  
 - **Database Creation:** Structured library database using MySQL. 
 - **Table Management:** Creation and organization of relational database tables.
 - **Data Insertion:** Inserting sample records into database tables.
